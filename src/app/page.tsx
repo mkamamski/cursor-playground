@@ -1,7 +1,7 @@
 export default function HomePage() {
   return (
     <main className="flex min-h-screen flex-col items-center justify-center bg-gradient-to-b from-slate-950 via-slate-900 to-slate-950 px-4">
-      <div className="mx-auto w-full max-w-2xl rounded-2xl border border-slate-800 bg-slate-900/60 p-8 shadow-xl shadow-slate-900/60">
+      <div className="mx-auto w-full max-w-2xl rounded-2xl border border-pink-800 bg-slate-900/60 p-8 shadow-xl shadow-slate-900/60">
         <p className="mb-3 text-xs font-semibold uppercase tracking-[0.2em] text-emerald-400">
           Next.js Scaffold
         </p>
